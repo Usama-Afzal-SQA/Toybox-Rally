@@ -1,0 +1,21 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/kart_stats_resource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+display_name = "Blockster"
+max_speed = 27.5
+acceleration = 22.0
+handling = 1.18
+drift_grip = 0.79
+weight = 1.15
+boost_power = 11.5
+offroad_resistance = 0.82
+primary_color = Color(0.08, 0.72, 0.33, 1)
+secondary_color = Color(0.07, 0.08, 0.12, 1)
+visual_style_id = &"blockster"
+trim_color = Color(0.07, 0.08, 0.12, 1)
+accent_color = Color(0.92, 0.95, 0.18, 1)
+wheel_color = Color(0.035, 0.04, 0.045, 1)
+texture_seed = 389

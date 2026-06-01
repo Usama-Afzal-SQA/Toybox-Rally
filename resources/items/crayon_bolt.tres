@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/item_resource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "crayon_bolt"
+display_name = "Crayon Bolt"
+icon_color = Color(0.96, 0.2, 0.55, 1)
+pickup_weight = 0.31
+cooldown = 0.55
+effect_scene = "res://scenes/items/projectile.tscn"
+ai_use_min_position = 2
+ai_use_max_position = 5
+

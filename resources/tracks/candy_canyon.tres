@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/track_resource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+display_name = "Candy Canyon"
+lap_count = 3
+scene_path = "res://scenes/tracks/toybox_track.tscn"
+checkpoint_count = 8
+music_id = "race_candy"
+track_id = "candy_canyon"
+theme_id = "candy"
+preview_color = Color(0.98, 0.22, 0.54, 1)
+

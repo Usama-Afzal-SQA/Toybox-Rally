@@ -1,0 +1,18 @@
+[gd_resource type="Resource" load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/racer_resource.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/characters/portraits/Pax_portrait.png" id="2"]
+[ext_resource type="Texture2D" path="res://assets/characters/spritesheets/Pax_head_sheet.png" id="3"]
+
+[resource]
+script = ExtResource("1")
+display_name = "Pax"
+palette_primary = Color(0.96, 0.52, 0.7, 1)
+palette_secondary = Color(0.31, 0.72, 0.7, 1)
+portrait_icon = ExtResource("2")
+head_sprite_sheet = ExtResource("3")
+head_frame_size = Vector2i(512, 512)
+head_scale = 1.0
+head_offset = Vector3(0, 0.04, -0.02)
+animation_mood = "electric"
+default_kart = "res://resources/karts/ribbon_rocket.tres"

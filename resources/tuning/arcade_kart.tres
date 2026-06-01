@@ -1,0 +1,13 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/tuning_resource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+gravity = 38.0
+steering_rate = 2.18
+drift_steering_bonus = 0.65
+mini_turbo_time = 1.05
+super_turbo_time = 1.6
+hit_stun_time = 1.15
+respawn_height = 1.2

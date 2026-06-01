@@ -1,0 +1,21 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/kart_stats_resource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+display_name = "Ribbon Rocket"
+max_speed = 31.0
+acceleration = 18.5
+handling = 1.08
+drift_grip = 0.73
+weight = 0.86
+boost_power = 15.5
+offroad_resistance = 0.66
+primary_color = Color(0.98, 0.22, 0.54, 1)
+secondary_color = Color(0.48, 0.24, 0.96, 1)
+visual_style_id = &"ribbon_rocket"
+trim_color = Color(0.48, 0.24, 0.96, 1)
+accent_color = Color(1, 0.82, 0.98, 1)
+wheel_color = Color(0.055, 0.045, 0.08, 1)
+texture_seed = 523

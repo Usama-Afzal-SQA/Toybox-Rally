@@ -1,0 +1,14 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/track_resource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+display_name = "Neon Desk"
+lap_count = 3
+scene_path = "res://scenes/tracks/toybox_track.tscn"
+checkpoint_count = 9
+music_id = "race_neon"
+track_id = "neon_desk"
+theme_id = "neon"
+preview_color = Color(0.48, 0.24, 0.96, 1)

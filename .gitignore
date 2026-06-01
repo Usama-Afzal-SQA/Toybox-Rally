@@ -1,0 +1,8 @@
+.godot/
+.import/
+export/
+exports/
+*.translation
+*.mono/
+.DS_Store
+

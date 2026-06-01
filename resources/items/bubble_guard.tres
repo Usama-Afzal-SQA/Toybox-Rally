@@ -1,0 +1,14 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/item_resource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "bubble_guard"
+display_name = "Bubble Guard"
+icon_color = Color(0.25, 0.85, 1, 1)
+pickup_weight = 0.31
+cooldown = 0.4
+ai_use_min_position = 1
+ai_use_max_position = 5
+

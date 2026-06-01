@@ -1,0 +1,14 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/track_resource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+display_name = "Toybox Rally"
+lap_count = 3
+scene_path = "res://scenes/tracks/toybox_track.tscn"
+checkpoint_count = 8
+music_id = "toybox_placeholder"
+track_id = "toybox_loop"
+theme_id = "toybox"
+preview_color = Color(0.12, 0.58, 1, 1)
